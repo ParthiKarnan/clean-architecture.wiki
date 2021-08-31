@@ -1,4 +1,4 @@
-# Welcome to the clean-architecture wiki!
+# Welcome to the Clean Architecture wiki!
 
 ## Prerequisites: 
 ### IDE and Database Servers:
